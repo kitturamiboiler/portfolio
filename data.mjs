@@ -39,7 +39,7 @@ export const projects = [
       "text": "사진 입력과 직접 보정을 함께 두었습니다. OCR 인식률 개선을 측정한 자료는 아닙니다.",
       "images": [
         [
-          "assets/supjigi/current/2026-11-29/pc-growth-input.jpg",
+          "assets/supjigi/current/2026-11-29/pc-growth-input-v2.jpg",
           "계산기 사진 입력과 직접 입력 안내 / 2026.11.29 운영 브라우저"
         ]
       ],
