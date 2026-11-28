@@ -1,23 +1,86 @@
 export const profile = { name: '문재민', nickname: 'm00n · 귀뚜라미보일러', email: 'mjm3204@naver.com', github: 'https://github.com/kitturamiboiler', site: 'https://kitturamiboiler.github.io/portfolio/', repository: 'https://github.com/kitturamiboiler/portfolio' };
 export const projects = [
   {
-    id: 'supjigi', name: '숲지기', type: '게임 정보 웹', title: '찾은 정보가\n나의 조합이 되기까지.',
-    period: '2026.11.05 ~ 현재', periodLabel: '진행 기간',
-    summary: '흩어진 게임 공략을 검색하고, 비교하고, 내 조합에 연결하는 탐색 경험.',
-    cover: 'assets/supjigi/pc-home-viewport.jpg', mobile: 'assets/supjigi/mobile-home-viewport.jpg', coverAlt: '숲지기의 검색과 초보자 가이드가 배치된 홈 화면', color: 'forest',
-    scope: '정보 구조 / 검색 UX / 모바일 편집', status: '2026.11 운영 화면 기준',
-    intro: 'Sword × Staff 비공식 한국어 게임 위키. 공략을 읽는 것에서 끝나지 않고, 필요한 정보를 찾아 자신의 스킬 조합으로 이어지도록 구성한 프로젝트입니다.',
-    context: '이름을 정확히 알지 못해도 정보를 찾고, 긴 공략을 읽는 중에도 스킬 효과를 확인하며, 휴대폰에서 조합을 수정해야 합니다.',
-    decision: '읽기 → 찾기 → 비교 → 조합으로 연결되는 경로를 만들고, 이용자의 질문과 현재 작업 맥락을 탐색의 기준으로 삼았습니다.',
-    chapters: [
-      { title: '용어보다, 궁금한 내용에서 출발하기', text: '홈에 검색과 초보자 시작 경로를 함께 배치했습니다. 정확한 항목 이름을 모르는 상황을 고려해 한국어·영어·관련어를 검색에 연결하고, 질문에서 공략과 도구로 이동하는 경로를 마련했습니다.', images: [['assets/supjigi/pc-home-viewport.jpg','운영 홈 · 검색과 시작 경로'],['assets/supjigi/mobile-search.jpg','운영 모바일 검색 · 질문과 관련 결과']], layout: 'mixed' },
-      { title: '검색의 다음 행동까지 보이도록', text: '“기사 추천 스킬”처럼 목적이 담긴 질문에서 티어표와 빌드로 이어지도록 입구를 확장했습니다. 새 답변을 생성하기보다 기존 자료에 도달하도록 연결하는 방향을 택했습니다. 아래 변경 전은 당시 운영 화면, 변경 후는 당시 로컬 검증 화면입니다.', images: [['assets/supjigi/search-before.jpg','변경 전 · 당시 운영 화면'],['assets/supjigi/search-after.jpg','변경 후 · 당시 로컬 검증 화면']], layout: 'compare' },
-      { title: '작은 화면에서는 드래그 대신 선택으로', text: '모바일에서는 슬롯을 눌러 선택창을 열고, 검색과 효과 요약으로 항목을 고르는 경로를 제공합니다. 데스크톱의 조합 편집과 모바일의 터치 편집을 각 화면에 맞게 구성하고, URL 공유·복원으로 같은 조합을 함께 볼 수 있게 했습니다.', images: [['assets/supjigi/pc-builder.jpg','운영 데스크톱 · 조합 연습장'],['assets/supjigi/mobile-picker.jpg','운영 모바일 · 슬롯 선택창']], layout: 'mixed' }
-    ],
-    outcome: '검색·필터·상세창·조합 공유로 이어지는 화면과 구현 근거가 남아 있습니다. 사용자 검색 성공률이나 만족도는 측정 자료가 없어 성과 수치로 제시하지 않습니다.',
-    next: '질문 검색에서 적절한 공략을 찾는지, 모바일에서 슬롯 변경을 완료하는지 과업 기반 사용성 검증이 필요합니다.',
-    source: 'portfolio-evidence1/README.md, user-flow.md, design-decisions.md, screens/README.md', live: 'https://supjigi.xyz/'
-  },
+  "id": "supjigi",
+  "name": "숲지기",
+  "type": "피드백으로 개선하는 게임 정보 웹",
+  "title": "불편하다는 말을,\n다음 개선으로.",
+  "period": "2026.11.05 ~ 현재",
+  "periodLabel": "진행 기간",
+  "summary": "실제 이용자의 질문을 목표 레벨 계산, 입력 보정, 읽기와 탐색의 개선으로 연결했습니다.",
+  "cover": "assets/supjigi/current/2026-11-29/pc-home.jpg",
+  "mobile": "assets/supjigi/current/2026-11-29/mobile-home.jpg",
+  "coverAlt": "2026년 11월 29일 숲지기 운영 홈. 직업별 진입, 통합 검색과 계산기 바로가기.",
+  "mobileAlt": "2026년 11월 29일 숲지기 모바일 운영 홈. 직업별 진입과 네 개의 하단 메뉴.",
+  "color": "forest",
+  "scope": "피드백 해석 / 과업 설계 / 반응형 UI",
+  "status": "2026.11.29 운영 화면 직접 확인 · 제보·코드 근거 대조",
+  "intro": "Sword × Staff 비공식 한국어 공략집을 만들고 운영하며, 길드 이용자의 의견을 개선 과제로 연결했습니다. AI를 활용해 구현하고, 어떤 불편을 먼저 풀지와 화면에 무엇을 남길지를 검토했습니다.",
+  "context": "다음 한 레벨까지 남은 시간만으로는 원하는 보상 시점을 판단하기 어려웠습니다. 사진 숫자 인식 실패와 영문 용어로 인한 읽기 불편, 홈 구역의 구분이 약하다는 제보도 함께 들어왔습니다.",
+  "decision": "불편을 목표 설정·입력 실패·읽기 이해로 나눴습니다. 계산 결과를 행동 가능한 날짜와 시각으로 바꾸고, 수동 보정 경로를 남겼으며, 새 기능을 늘리기 전에 기존 내용과 탐색 구조를 검수하는 방향을 택했습니다.",
+  "chapters": [
+    {
+      "title": "다음 한 레벨에서, 원하는 목표 레벨까지",
+      "text": "목표 레벨·KST 도달 시각·중간 단계 결과로 계산 과업을 확장했습니다.",
+      "images": [
+        [
+          "assets/supjigi/current/2026-11-29/pc-growth-result.jpg",
+          "목표 Lv.100과 중간 Lv.99 결과 / 예시 입력 / 2026.11.29 운영 브라우저"
+        ],
+        [
+          "assets/supjigi/current/2026-11-29/mobile-growth-result.jpg",
+          "모바일 계산 결과 / 예시 입력 / 2026.11.29 운영 브라우저"
+        ]
+      ],
+      "layout": "mixed"
+    },
+    {
+      "title": "사진을 읽지 못해도, 입력은 계속되도록",
+      "text": "사진 입력과 직접 보정을 함께 두었습니다. OCR 인식률 개선을 측정한 자료는 아닙니다.",
+      "images": [
+        [
+          "assets/supjigi/current/2026-11-29/pc-growth-input.jpg",
+          "계산기 사진 입력과 직접 입력 안내 / 2026.11.29 운영 브라우저"
+        ]
+      ],
+      "layout": "single"
+    },
+    {
+      "title": "내 직업에서 시작하는 탐색",
+      "text": "직업별 공략, 검색과 계산기를 과업에 맞춰 연결하고 모바일의 주요 메뉴를 네 개로 정리했습니다.",
+      "images": [
+        [
+          "assets/supjigi/current/2026-11-29/pc-home.jpg",
+          "직업별 진입·검색·계산기를 모은 홈 / 2026.11.29 운영 브라우저"
+        ],
+        [
+          "assets/supjigi/current/2026-11-29/mobile-home.jpg",
+          "직업별 진입과 모바일 하단 메뉴 / 2026.11.29 운영 브라우저"
+        ]
+      ],
+      "layout": "mixed"
+    },
+    {
+      "title": "새 기능보다, 읽다가 막히는 부분부터",
+      "text": "영문 용어와 구역 구분에 대한 의견을 바탕으로 내용 검수를 우선했습니다.",
+      "images": [
+        [
+          "assets/supjigi/current/2026-11-29/pc-article.jpg",
+          "기사 공략 / 핵심 설명과 원문·적용 기준 / 2026.11.29 운영 브라우저"
+        ],
+        [
+          "assets/supjigi/current/2026-11-29/mobile-article.jpg",
+          "모바일 기사 공략 / 접을 수 있는 문서 목차 / 2026.11.29 운영 브라우저"
+        ]
+      ],
+      "layout": "mixed"
+    }
+  ],
+  "outcome": "목표 레벨과 KST 도달 시각, 중간 단계가 실제 운영 화면에 표시되는 것을 예시 입력으로 확인했습니다. 개편된 홈·본문·도감도 직접 촬영했습니다. 이용자 만족도·과업 시간·OCR 인식률의 개선 수치는 측정하지 않았습니다.",
+  "next": "계산 결과가 실제 플레이 계획에 도움이 되는지, 사진 인식 실패 후 직접 보정을 완료할 수 있는지, 용어와 홈 구분의 불편이 줄었는지 후속 확인이 필요합니다.",
+  "source": "2026.11.29 제공 피드백·의사결정 기록, 2026.11.29 운영 화면 직접 확인",
+  "live": "https://supjigi.xyz/"
+},
   {
     id: 'omagotchi', name: 'Omagotchi', type: '캐릭터 기반 학습 서비스', title: '공부하는 일상에\n성장하는 즐거움을.',
     period: '2026.07.06 ~ 2026.09.22', periodLabel: '작업 기간',

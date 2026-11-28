@@ -44,3 +44,7 @@ Omagotchi의 대표 화면은 2026.11.15 omagotchi.site에서 직접 촬영한 �
 ```md
 [![문재민 포트폴리오](https://raw.githubusercontent.com/kitturamiboiler/portfolio/main/assets/readme/profile.svg)](https://kitturamiboiler.github.io/portfolio/)
 ```
+
+## 2026.11.29 숲지기 개편 반영
+
+현재 운영 캡처 8장(PC 1440×1000 / 모바일 브라우저 390×844)을 추가했습니다. 메인·소개·상세의 숲지기 설명을 목표 레벨 계산, 입력 실패 대응, 읽기·탐색 개선으로 갱신했습니다. 피드백 대화는 익명 공개용 요약만 사용하며 원본·설정·실패한 캡처는 포함하지 않습니다. `screen-stories.mjs`가 실제 화면별 소제목과 설명을 담당합니다. 새 공개 근거 문서 3개를 추가했고 기존 자료는 과거 기록으로 유지합니다.

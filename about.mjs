@@ -55,7 +55,7 @@ export const about=()=>`<main id="main" class="resume wrap">
   </article>
   <article class="resume-project">
    <div><h3><a href="projects/supjigi.html">숲지기</a></h3><p class="resume-context">게임 정보 탐색·조합 웹</p>${projectPeriod('supjigi')}</div>
-   <div><p class="resume-responsibility">AI를 활용한 웹 구현 · 정보 탐색과 모바일 UI 검토</p><ul><li>질문 검색에서 공략을 찾고 스킬 조합으로 이어지는 탐색 흐름을 검토했습니다.</li><li>모바일에서 슬롯을 선택하고 효과를 비교하며 조합을 편집할 수 있도록 구성했습니다.</li></ul><a class="resume-case-link" href="projects/supjigi.html">정보 탐색 사례 보기</a></div>
+   <div><p class="resume-responsibility">실제 피드백 기반 UX 개선 · AI 활용 구현</p><ul><li>목표 레벨·입력 실패·읽기 불편을 구분해 계산기와 정보 탐색을 개선했습니다.</li><li>원본 제보와 구현 근거를 대조하고, 목표 도달 시각과 모바일 운영 화면을 확인했습니다.</li></ul><a class="resume-case-link" href="projects/supjigi.html">정보 탐색 사례 보기</a></div>
   </article>
  </section>
  <section class="resume-awards" aria-labelledby="resume-awards-title">

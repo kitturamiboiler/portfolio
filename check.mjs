@@ -39,4 +39,10 @@ for(const [id,entry] of Object.entries(evidence)) {
  assert(firstChapter.indexOf('class="gallery')<firstChapter.indexOf('class="chapter-reason"'),`${id}: show screenshot before explanation`);
  for(const item of entry.images)assert(html.includes(item.src),`${id}: missing evidence image ${item.name}`);
 }
+const refreshedSup=readFileSync('projects/supjigi.html','utf8');
+assert(refreshedSup.includes('id="feedback"')&&refreshedSup.includes('목표 레벨'),'Updated Supjigi must retain feedback evidence and target-level case');
+assert(refreshedSup.includes('current/2026-11-29/pc-home.jpg'),'Supjigi should feature current production UI');
+for(const file of files)assert(!/supjigi-20261129-private|feedback-originals|비공개원본포함|screens\/capture-attempts/.test(readFileSync(file,'utf8')),file+': private or rejected capture must not be published');
+const captureRecord=JSON.parse(readFileSync('assets/supjigi/current/2026-11-29/capture-record.json','utf8'));
+for(const shot of captureRecord.captures){assert.equal(shot.imageWidth,shot.width,'Capture width should match observed CSS viewport');assert.equal(shot.imageHeight,shot.height,'Capture height should match observed CSS viewport');}
 console.log(`PASS: ${files.length} pages, links, anchors, intrinsic image sizes, accessible lightboxes, and all ${Object.values(evidence).reduce((sum,entry)=>sum+entry.images.length,0)} evidence images.`);

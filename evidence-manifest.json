@@ -203,187 +203,274 @@
         "src": "assets/supjigi/evidence/archive/2026-11-08/mobile-build.webp",
         "name": "archive/2026-11-08/mobile-build.webp",
         "archive": true,
-        "format": "webp"
+        "format": "webp",
+        "caption": "mobile-build / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-08/mobile-picker.webp",
         "name": "archive/2026-11-08/mobile-picker.webp",
         "archive": true,
-        "format": "webp"
+        "format": "webp",
+        "caption": "mobile-picker / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-09/builder-after.png",
         "name": "archive/2026-11-09/builder-after.png",
         "archive": true,
-        "format": "png"
+        "format": "png",
+        "caption": "builder-after / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-09/builder-before.png",
         "name": "archive/2026-11-09/builder-before.png",
         "archive": true,
-        "format": "png"
+        "format": "png",
+        "caption": "builder-before / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-09/loadout-after.png",
         "name": "archive/2026-11-09/loadout-after.png",
         "archive": true,
-        "format": "png"
+        "format": "png",
+        "caption": "loadout-after / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-09/loadout-before.png",
         "name": "archive/2026-11-09/loadout-before.png",
         "archive": true,
-        "format": "png"
+        "format": "png",
+        "caption": "loadout-before / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-13/performance-before.webp",
         "name": "archive/2026-11-13/performance-before.webp",
         "archive": true,
-        "format": "webp"
+        "format": "webp",
+        "caption": "performance-before / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-13/performance-changes.webp",
         "name": "archive/2026-11-13/performance-changes.webp",
         "archive": true,
-        "format": "webp"
+        "format": "webp",
+        "caption": "performance-changes / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-13/performance-check.webp",
         "name": "archive/2026-11-13/performance-check.webp",
         "archive": true,
-        "format": "webp"
+        "format": "webp",
+        "caption": "performance-check / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/reading-after.jpg",
         "name": "archive/2026-11-15/reading-after.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "reading-after / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/reading-before.jpg",
         "name": "archive/2026-11-15/reading-before.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "reading-before / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/search-after.jpg",
         "name": "archive/2026-11-15/search-after.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "search-after / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/search-before.jpg",
         "name": "archive/2026-11-15/search-before.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "search-before / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/skill-after.jpg",
         "name": "archive/2026-11-15/skill-after.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "skill-after / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/skill-before.jpg",
         "name": "archive/2026-11-15/skill-before.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "skill-before / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/archive/2026-11-15/tier-table.jpg",
         "name": "archive/2026-11-15/tier-table.jpg",
         "archive": true,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "tier-table / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-builder.jpg",
         "name": "mobile-builder.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-builder / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-detail.jpg",
         "name": "mobile-detail.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-detail / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-home-viewport.jpg",
         "name": "mobile-home-viewport.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-home-viewport / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-home.jpg",
         "name": "mobile-home.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-home / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-picker.jpg",
         "name": "mobile-picker.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-picker / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-search.jpg",
         "name": "mobile-search.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-search / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-skill-dialog.jpg",
         "name": "mobile-skill-dialog.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-skill-dialog / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/mobile-tiers.jpg",
         "name": "mobile-tiers.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "mobile-tiers / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-builder.jpg",
         "name": "pc-builder.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-builder / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-detail.jpg",
         "name": "pc-detail.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-detail / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-home-viewport.jpg",
         "name": "pc-home-viewport.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-home-viewport / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-home.jpg",
         "name": "pc-home.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-home / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-search.jpg",
         "name": "pc-search.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-search / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-skill-dialog.jpg",
         "name": "pc-skill-dialog.jpg",
-        "archive": false,
-        "format": "jpg"
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-skill-dialog / 2026.11.15 이전 수집 기록"
       },
       {
         "src": "assets/supjigi/evidence/pc-tiers.jpg",
         "name": "pc-tiers.jpg",
+        "archive": true,
+        "format": "jpg",
+        "caption": "pc-tiers / 2026.11.15 이전 수집 기록"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/pc-home.jpg",
+        "name": "current/2026-11-29/pc-home.jpg",
         "archive": false,
-        "format": "jpg"
+        "format": "jpg",
+        "caption": "직업별 진입·검색·계산기를 모은 홈 / 2026.11.29 운영 브라우저 캡처"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/mobile-home.jpg",
+        "name": "current/2026-11-29/mobile-home.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "직업별 진입과 네 개 하단 메뉴 / 2026.11.29 운영 브라우저 캡처"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/pc-growth-input.jpg",
+        "name": "current/2026-11-29/pc-growth-input.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "사진 입력과 직접 입력 안내 / 2026.11.29 운영 브라우저 캡처"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/pc-growth-result.jpg",
+        "name": "current/2026-11-29/pc-growth-result.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "목표 레벨·KST·중간 단계 결과 / 2026.11.29 운영 브라우저 캡처 / 예시 입력"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/mobile-growth-result.jpg",
+        "name": "current/2026-11-29/mobile-growth-result.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "모바일 목표 레벨 계산 결과 / 2026.11.29 운영 브라우저 캡처 / 예시 입력"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/pc-article.jpg",
+        "name": "current/2026-11-29/pc-article.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "기사 공략의 핵심 설명과 근거 / 2026.11.29 운영 브라우저 캡처"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/mobile-article.jpg",
+        "name": "current/2026-11-29/mobile-article.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "모바일 공략과 접이식 목차 / 2026.11.29 운영 브라우저 캡처"
+      },
+      {
+        "src": "assets/supjigi/current/2026-11-29/pc-pets.jpg",
+        "name": "current/2026-11-29/pc-pets.jpg",
+        "archive": false,
+        "format": "jpg",
+        "caption": "판타몬 도감의 이미지·분류·검색 / 2026.11.29 운영 브라우저 캡처"
       }
     ],
     "docs": [
@@ -411,6 +498,21 @@
         "title": "사용자 탐색 흐름",
         "src": "evidence/supjigi/document-5.txt",
         "original": "user-flow.md"
+      },
+      {
+        "title": "실제 피드백과 변경의 연결 — 2026.11.29",
+        "src": "evidence/supjigi/document-6.txt",
+        "original": "feedback-evidence-2026-11-29.md"
+      },
+      {
+        "title": "과업과 정보 위계의 결정 — 2026.11.29",
+        "src": "evidence/supjigi/document-7.txt",
+        "original": "design-decisions-2026-11-29.md"
+      },
+      {
+        "title": "운영 화면 확인 범위 — 2026.11.29",
+        "src": "evidence/supjigi/document-8.txt",
+        "original": "verification-2026-11-29.md"
       }
     ]
   },
